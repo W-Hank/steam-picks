@@ -1,5 +1,5 @@
 {
-"_updated": "2026-12-04 05:45",
+"_updated": "2026-12-05 04:42",
 "1227890": {
 "name": "夏日狂想曲：乡间的难忘回忆",
 "low": 17.7,
@@ -463,22 +463,22 @@
 "272600": {
 "name": "Detective Grimoire",
 "low": 5,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "501300": {
 "name": "What Remains of Edith Finch",
 "low": 3.89,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "557600": {
 "name": "Gorogoa",
 "low": 2.89,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "508440": {
 "name": "Totally Accurate Battle Simulator",
 "low": 4.7,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "41050": {
 "name": "Serious Sam Classic: The First Encounter",
@@ -498,7 +498,7 @@
 "262060": {
 "name": "暗黑地牢 Darkest Dungeon",
 "low": 2.88,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "435150": {
 "name": "神界：原罪2 - 终极版",
@@ -508,7 +508,7 @@
 "327400": {
 "name": "Sid Meier's Colonization (Classic)",
 "low": 3.64,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "1222140": {
 "name": "底特律：化身为人",
@@ -518,12 +518,12 @@
 "504230": {
 "name": "Celeste",
 "low": 4.99,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "1174180": {
 "name": "Red Dead Redemption 2",
 "low": 14.99,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "22320": {
 "name": "The Elder Scrolls III: Morrowind® Game of the Year Edition",
@@ -563,7 +563,7 @@
 "418240": {
 "name": "Shadow Tactics: Blades of the Shogun",
 "low": 2.49,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "1388770": {
 "name": "Cruelty Squad",
@@ -578,7 +578,7 @@
 "960090": {
 "name": "Bloons TD 6",
 "low": 9.4,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "683320": {
 "name": "GRIS",
@@ -588,7 +588,7 @@
 "1434480": {
 "name": "爱上火车-Last Run!!-",
 "low": 44.84,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "238460": {
 "name": "BattleBlock Theater®",
@@ -598,12 +598,12 @@
 "880950": {
 "name": "爱上火车-Pure Station-",
 "low": 23.4,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "632470": {
 "name": "Disco Elysium - The Final Cut",
 "low": 7.89,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "666140": {
 "name": "波西亚时光",
@@ -618,12 +618,12 @@
 "391540": {
 "name": "Undertale",
 "low": 7.2,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "1230140": {
 "name": "ATRI -My Dear Moments-",
 "low": 29.2,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "221260": {
 "name": "小小炼狱",
@@ -633,46 +633,76 @@
 "247080": {
 "name": "节奏地牢",
 "low": 4.8,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "509220": {
 "name": "Save Jesus",
 "low": 2.5,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "646570": {
 "name": "Slay the Spire",
 "low": 6.24,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "883710": {
 "name": "Resident Evil 2",
 "low": 7.8,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "2050650": {
 "name": "Resident Evil 4",
 "low": 9.8,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "1424330": {
 "name": "摇摆狗狗",
 "low": 3.99,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "787480": {
 "name": "Phoenix Wright: Ace Attorney Trilogy",
 "low": 9.75,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "1196590": {
 "name": "Resident Evil Village",
 "low": 9.99,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
 },
 "433340": {
 "name": "Slime Rancher",
 "low": 4.18,
-"update": "2026-12-04 05:45"
+"update": "2026-12-05 04:42"
+},
+"2179850": {
+"name": "Cobalt Core",
+"low": 30.4,
+"update": "2026-12-05 04:42"
+},
+"546560": {
+"name": "Half-Life: Alyx",
+"low": 49.5,
+"update": "2026-12-05 04:42"
+},
+"2990": {
+"name": "FlatOut 2",
+"low": 2.49,
+"update": "2026-12-05 04:42"
+},
+"548430": {
+"name": "深岩银河",
+"low": 8.99,
+"update": "2026-12-05 04:42"
+},
+"292030": {
+"name": "巫师3：狂猎 — 重制版",
+"low": 39.99,
+"update": "2026-12-05 04:42"
+},
+"356190": {
+"name": "Middle-earth™: Shadow of War™",
+"low": 2.5,
+"update": "2026-12-05 04:42"
 }
 }
