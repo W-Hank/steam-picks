@@ -1,5 +1,5 @@
 {
-"_updated": "2026-12-17 09:15",
+"_updated": "2026-12-18 07:17",
 "1227890": {
 "name": "夏日狂想曲：乡间的难忘回忆",
 "low": 17.7,
@@ -182,8 +182,8 @@
 },
 "412830": {
 "name": "STEINS;GATE",
-"low": 27,
-"update": "2026-11-24 04:41"
+"low": 22.5,
+"update": "2026-12-18 07:17"
 },
 "260230": {
 "name": "Valiant Hearts: The Great War™ / Soldats Inconnus : Mémoires de la Grande Guerre™",
@@ -208,7 +208,7 @@
 "206190": {
 "name": "Gunpoint",
 "low": 7.2,
-"update": "2026-11-19 04:44"
+"update": "2026-12-18 07:17"
 },
 "594130": {
 "name": "Winds of Change",
@@ -357,8 +357,8 @@
 },
 "219990": {
 "name": "Grim Dawn",
-"low": 13,
-"update": "2026-11-26 04:45"
+"low": 9.3,
+"update": "2026-12-18 07:17"
 },
 "213670": {
 "name": "South Park™: The Stick of Truth™",
@@ -368,12 +368,12 @@
 "1237970": {
 "name": "Titanfall® 2",
 "low": 23.7,
-"update": "2026-12-03 05:49"
+"update": "2026-12-18 07:17"
 },
 "1426210": {
 "name": "双人成行",
 "low": 39.6,
-"update": "2026-12-03 05:49"
+"update": "2026-12-18 07:17"
 },
 "1693980": {
 "name": "死亡空间",
@@ -383,12 +383,12 @@
 "457140": {
 "name": "缺氧",
 "low": 17.4,
-"update": "2026-11-26 04:45"
+"update": "2026-12-18 07:17"
 },
 "3480": {
 "name": "Peggle Deluxe",
 "low": 5.6,
-"update": "2026-12-03 05:49"
+"update": "2026-12-18 07:17"
 },
 "3540": {
 "name": "Peggle™ Nights",
@@ -413,7 +413,7 @@
 "289070": {
 "name": "Sid Meier’s Civilization® VI",
 "low": 3.82,
-"update": "2026-12-03 05:49"
+"update": "2026-12-18 07:17"
 },
 "1850570": {
 "name": "DEATH STRANDING DIRECTOR'S CUT",
@@ -503,7 +503,7 @@
 "435150": {
 "name": "神界：原罪2 - 终极版",
 "low": 33,
-"update": "2026-11-30 04:40"
+"update": "2026-12-18 07:17"
 },
 "327400": {
 "name": "Sid Meier's Colonization (Classic)",
@@ -513,7 +513,7 @@
 "1222140": {
 "name": "底特律：化身为人",
 "low": 5.97,
-"update": "2026-11-30 04:40"
+"update": "2026-12-18 07:17"
 },
 "504230": {
 "name": "Celeste",
@@ -533,7 +533,7 @@
 "1145360": {
 "name": "Hades",
 "low": 23,
-"update": "2026-12-01 04:38"
+"update": "2026-12-18 07:17"
 },
 "1328840": {
 "name": "Lost in Play",
@@ -573,7 +573,7 @@
 "1067850": {
 "name": "Kindergarten 2",
 "low": 14.5,
-"update": "2026-11-30 04:40"
+"update": "2026-12-18 07:17"
 },
 "960090": {
 "name": "Bloons TD 6",
@@ -643,12 +643,12 @@
 "646570": {
 "name": "Slay the Spire",
 "low": 22,
-"update": "2026-12-17 09:15"
+"update": "2026-12-18 07:17"
 },
 "883710": {
 "name": "Resident Evil 2",
 "low": 7.99,
-"update": "2026-12-17 09:15"
+"update": "2026-12-18 07:17"
 },
 "2050650": {
 "name": "Resident Evil 4",
@@ -683,7 +683,7 @@
 "546560": {
 "name": "Half-Life: Alyx",
 "low": 49.5,
-"update": "2026-12-09 12:29"
+"update": "2026-12-18 07:17"
 },
 "2990": {
 "name": "FlatOut 2",
@@ -718,7 +718,7 @@
 "304430": {
 "name": "INSIDE",
 "low": 9,
-"update": "2026-12-14 16:51"
+"update": "2026-12-18 07:17"
 },
 "1882500": {
 "name": "Cattails: Wildwood Story",
@@ -793,7 +793,7 @@
 "996580": {
 "name": "Spyro™ Reignited Trilogy",
 "low": 25,
-"update": "2026-12-17 09:15"
+"update": "2026-12-18 07:17"
 },
 "346010": {
 "name": "围攻",
@@ -859,5 +859,60 @@
 "name": "GlitchSPANKR",
 "low": 19.99,
 "update": "2026-12-17 09:15"
+},
+"550": {
+"name": "Left 4 Dead 2",
+"low": 7,
+"update": "2026-12-18 07:17"
+},
+"620": {
+"name": "Portal 2",
+"low": 7,
+"update": "2026-12-18 07:17"
+},
+"242760": {
+"name": "The Forest",
+"low": 13.3,
+"update": "2026-12-18 07:17"
+},
+"400": {
+"name": "Portal",
+"low": 7,
+"update": "2026-12-18 07:17"
+},
+"568220": {
+"name": "Lobotomy Corporation | Monster Management Simulation",
+"low": 27.2,
+"update": "2026-12-18 07:17"
+},
+"220": {
+"name": "Half-Life 2",
+"low": 7,
+"update": "2026-12-18 07:17"
+},
+"1567800": {
+"name": "星空列车与白的旅行",
+"low": 21,
+"update": "2026-12-18 07:17"
+},
+"250900": {
+"name": "The Binding of Isaac: Rebirth",
+"low": 15,
+"update": "2026-12-18 07:17"
+},
+"337340": {
+"name": "Finding Paradise《寻找天堂》",
+"low": 7,
+"update": "2026-12-18 07:17"
+},
+"1118200": {
+"name": "People Playground",
+"low": 3,
+"update": "2026-12-18 07:17"
+},
+"391220": {
+"name": "Rise of the Tomb Raider™",
+"low": 5.99,
+"update": "2026-12-18 07:17"
 }
 }
